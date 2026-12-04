@@ -1,9 +1,9 @@
-title: John Smith
-description: My Personal Blog
-author: John Smith
+title: 敲可爱の小博客
+description: 我的个人博客
+author: 敲可爱の小博客
 logo: /hcz-jekyll-blog/static/img/avatar.png
-github: https://github.com/codeasashu
-about: Freelance developer
+github: https://github.com/508951196
+about: 自由开发者
 
 baseurl: ""
 url: ""
@@ -11,7 +11,7 @@ url: ""
 allowsearch: true
 
 disqus_shortname: aboutashu
-google_analytics: UA-72862926-1
+google_analytics: 00-0000000-0
 
 share:
   twitter_username: \#
